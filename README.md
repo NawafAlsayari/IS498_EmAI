@@ -1,4 +1,4 @@
-# IS498_EmAI
+# IS498_WajdAI
 
 **An Emotionally Intelligent Chatbot with an Animated Avatar**
 
