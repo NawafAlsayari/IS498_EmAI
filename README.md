@@ -8,35 +8,35 @@ BY NAWAF ALSAYARI, BASEL ALRABIAH, ABDULMOHSEN ALSALAMAH
 
 ## Interactive Prototype
 
-`prototype.html` — a single self-contained HTML file (no build step, no dependencies).
+The prototype runs from `index.html` and needs no build step and no dependencies.
 
-Open it directly in a browser, or view it rendered via GitHub Pages.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Markup for the four screens |
+| `styles.css` | Design system, layout and avatar animation |
+| `app.js` | Routing, bilingual copy, emotion detection, replies and demo data |
 
 ### Screens
 
 | Screen | What it shows |
 | --- | --- |
-| Home | Landing / entry point with the assistant introduction |
-| Chat | Conversation view with the animated avatar and emotion cues |
-| Dashboard | Mood tracking and conversation analytics |
-| Settings | Language, voice, avatar and privacy preferences |
+| Home | Landing page with the assistant introduction |
+| Chat | Conversation view with the animated avatar and detected emotion |
+| Dashboard | Operator view with mood distribution and recent conversations |
+| Settings | Language, consent, avatar style, voice and data deletion |
+
+Features: EN/AR switching with automatic RTL layout, six-emotion detection with confidence, avatar expression and lip-sync, browser speech synthesis, and local-only storage of conversations.
 
 ### Run locally
 
 ```bash
-# Windows
-start prototype.html
-
-# macOS
-open prototype.html
-
-# Linux
-xdg-open prototype.html
-```
-
-Or serve it:
-
-```bash
 python -m http.server 8000
-# then open http://localhost:8000/prototype.html
+# then open http://localhost:8000/index.html
 ```
+
+Opening `index.html` directly from the file system also works.
+
+### Live demo
+
+Enable **Settings → Pages → Deploy from branch → main / root** to publish the prototype at
+`https://nawafalsayari.github.io/IS498_EmAI/`.
