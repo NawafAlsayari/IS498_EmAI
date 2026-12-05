@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-avatar-style="sage">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F3EEE4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23F3EEE4' stroke='%230E5A48' stroke-width='1.6'/%3E%3Cpath d='M10 19c1.8 3 10.2 3 12 0' fill='none' stroke='%230E5A48' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='11.5' cy='13' r='1.5' fill='%230E5A48'/%3E%3Ccircle cx='20.5' cy='13' r='1.5' fill='%230E5A48'/%3E%3C/svg%3E">
+<title>Wajd — An emotionally intelligent assistant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="common.skip">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/home" aria-label="Wajd, home" data-i18n-aria="brand.home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M10 19c1.8 3 10.2 3 12 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="11.5" cy="13" r="1.5" fill="currentColor"/>
+          <circle cx="20.5" cy="13" r="1.5" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text"><span class="brand-name">Wajd</span><span class="brand-ar" lang="ar" dir="rtl">وجد</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary" data-i18n-aria="nav.label">
+      <a href="#/home" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="#/chat" data-nav="chat" data-i18n="nav.chat">Chat</a>
+      <a href="#/dashboard" data-nav="dashboard" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="#/settings" data-nav="settings" data-i18n="nav.settings">Settings</a>
+    </nav>
+    <div class="top-actions">
+      <span class="proto-tag" data-i18n="common.prototype">Prototype</span>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="common.language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">ع</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- HOME -->
+  <section class="screen" id="screen-home" data-screen="home" hidden>
+    <div class="wrap home-grid">
+      <div class="home-copy">
+        <p class="eyebrow" data-i18n="home.eyebrow">IS498 · Graduation project</p>
+        <h1 tabindex="-1" data-i18n="home.title">A calmer way to be heard.</h1>
+        <p class="lede" data-i18n="home.lede">A bilingual assistant that reads the feeling behind your words and answers in a way that meets you there — in English or Arabic.</p>
+        <div class="home-actions">
+          <a class="btn btn-primary" href="#/chat">
+            <span data-i18n="home.cta">Start a conversation</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#/dashboard" data-i18n="home.secondary">Operator dashboard</a>
+        </div>
+        <p class="fineprint" data-i18n="home.note">Interactive prototype · sample data · no account required</p>
+      </div>
+      <aside class="portrait">
+        <div class="portrait-plate">
+          <div class="avatar-slot" data-avatar="home"></div>
+          <div class="portrait-status"><span class="status-dot dot-ready"></span><span data-i18n="home.cardStatus">Ready</span></div>
+        </div>
+        <p class="portrait-caption" data-i18n="home.cardCaption">The face reflects the emotion detected in your message, while the voice and mouth move with the reply.</p>
+      </aside>
+    </div>
+    <div class="wrap values">
+      <ol>
+        <li><span class="num">01</span><h2 data-i18n="home.v1t">Reads the feeling</h2><p data-i18n="home.v1d">Classifies text into six emotional states and shows the result in plain language, not model class numbers.</p></li>
+        <li><span class="num">02</span><h2 data-i18n="home.v2t">Answers in your language</h2><p data-i18n="home.v2d">Replies in Arabic or English, flips the layout direction automatically, and keeps the conversation in context.</p></li>
+        <li><span class="num">03</span><h2 data-i18n="home.v3t">Speaks and moves with you</h2><p data-i18n="home.v3d">Turns the reply into speech and synchronises the face and mouth with what is being said.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CHAT -->
+  <section class="screen" id="screen-chat" data-screen="chat" hidden>
+    <div class="wrap chat-head">
+      <div>
+        <p class="eyebrow" data-i18n="chat.eyebrow">Conversation</p>
+        <h1 tabindex="-1" data-i18n="chat.title">A quiet space to talk.</h1>
+      </div>
+      <button type="button" class="btn btn-ghost btn-sm" id="new-chat">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span data-i18n="chat.new">New conversation</span>
+      </button>
+    </div>
+    <div class="wrap chat-shell">
+      <section class="chat-panel" aria-label="Conversation" data-i18n-aria="chat.panelLabel">
+        <div class="messages-scroll" id="messages-scroll">
+          <div id="message-list" role="log"></div>
+          <div id="typing" class="typing" role="status" aria-live="polite" hidden>
+            <span></span><span></span><span></span><span class="sr-only" data-i18n="chat.thinking">Thinking</span>
+          </div>
+        </div>
+        <div class="suggestions" id="suggestions">
+          <p class="suggest-label" data-i18n="chat.suggestLabel">Try one of these</p>
+          <div class="suggest-row">
+            <button type="button" class="suggest" data-suggest="chat.suggest1" data-i18n="chat.suggest1">I'm anxious about my final exams.</button>
+            <button type="button" class="suggest" data-suggest="chat.suggest2" data-i18n="chat.suggest2">I had a good day today.</button>
+            <button type="button" class="suggest" data-suggest="chat.suggest3" data-i18n="chat.suggest3">I feel alone this week.</button>
+          </div>
+        </div>
+        <form class="composer" id="composer" novalidate>
+          <div class="emotion-badge">
+            <span class="eb-label" data-i18n="chat.detected">Detected emotion</span>
+            <span class="eb-value" id="emotion-value" aria-live="polite"><span class="dot" style="--e:#6E695D"></span><span>Neutral</span></span>
+          </div>
+          <label class="sr-only" for="message-input" data-i18n="chat.placeholder">Message</label>
+          <textarea id="message-input" rows="1" maxlength="600" enterkeyhint="send" placeholder="Type what you're feeling…" data-i18n-placeholder="chat.placeholder" aria-describedby="composer-hint input-error"></textarea>
+          <p class="field-error" id="input-error" role="alert" hidden></p>
+          <p class="composer-hint" id="composer-hint" data-i18n="chat.hint">Press Enter to send, Shift + Enter for a new line.</p>
+          <div class="composer-actions">
+            <button type="button" class="icon-btn" id="mic-btn" aria-pressed="false" aria-label="Voice input" data-i18n-aria="chat.mic">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </button>
+            <button type="submit" class="btn btn-primary" id="send-btn"><span data-i18n="chat.send">Send</span></button>
+          </div>
+        </form>
+        <p id="chat-announcer" class="sr-only" aria-live="polite"></p>
+      </section>
+
+      <aside class="avatar-panel" aria-label="Avatar" data-i18n-aria="chat.avatarLabel">
+        <div class="avatar-stage"><div class="avatar-slot" data-avatar="chat"></div></div>
+        <div class="avatar-status-row">
+          <span class="status-dot dot-ready" id="chat-status-dot"></span>
+          <span id="avatar-status" data-i18n="chat.ready">Ready</span>
+        </div>
+        <div class="avatar-controls">
+          <label class="toggle-row" for="friendly-toggle">
+            <span class="toggle-copy">
+              <span class="toggle-title" data-i18n="chat.friendly">Friendly support</span>
+              <span class="toggle-hint" data-i18n="chat.friendlyHint">A gentler, reassuring register.</span>
+            </span>
+            <input type="checkbox" id="friendly-toggle" class="toggle-input">
+            <span class="toggle-ui" aria-hidden="true"></span>
+          </label>
+          <label class="toggle-row" for="voice-toggle">
+            <span class="toggle-copy">
+              <span class="toggle-title" data-i18n="chat.voice">Voice reply</span>
+              <span class="toggle-hint" data-i18n="chat.voiceHint">Read the reply aloud.</span>
+            </span>
+            <input type="checkbox" id="voice-toggle" class="toggle-input" checked>
+            <span class="toggle-ui" aria-hidden="true"></span>
+          </label>
+          <button type="button" class="btn btn-ghost btn-sm" id="stop-speech" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5" stroke="currentColor" stroke-width="1.7"/></svg>
+            <span data-i18n="chat.stop">Stop speech</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="screen" id="screen-dashboard" data-screen="dashboard" hidden>
+    <div class="wrap page-head">
+      <div>
+        <p class="eyebrow" data-i18n="dash.eyebrow">For operators</p>
+        <h1 tabindex="-1" data-i18n="dash.title">Operator dashboard</h1>
+        <p class="page-sub" data-i18n="dash.sampleNote">Sample data for demonstration only.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Time range" data-i18n-aria="dash.inRange">
+        <button type="button" data-range="0" aria-pressed="false" data-i18n="dash.today">Today</button>
+        <button type="button" data-range="7" aria-pressed="true" data-i18n="dash.7">7 days</button>
+        <button type="button" data-range="30" aria-pressed="false" data-i18n="dash.30">30 days</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="kpis">
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="dash.kpiConv">Conversations</span>
+          <strong class="kpi-value" id="kpi-conv">18</strong>
+          <span class="kpi-note" data-i18n="dash.inRange">In the selected range</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="dash.kpiPos">Positive share</span>
+          <strong class="kpi-value" id="kpi-pos">28%</strong>
+          <span class="kpi-note" data-i18n="dash.inRange">In the selected range</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="dash.kpiAnx">Anxious share</span>
+          <strong class="kpi-value" id="kpi-anx">19%</strong>
+          <span class="kpi-note" data-i18n="dash.inRange">In the selected range</span>
+        </div>
+      </div>
+      <div class="dash-grid">
+        <section class="panel chart-panel" aria-labelledby="dist-title">
+          <div class="panel-head">
+            <h2 id="dist-title" data-i18n="dash.distTitle">Emotion distribution</h2>
+            <span class="panel-note" data-i18n="dash.distNote">One conversation per bar</span>
+          </div>
+          <div class="bars" id="emotion-bars" aria-hidden="true"></div>
+          <div id="chart-table"></div>
+        </section>
+        <section class="panel" aria-labelledby="recent-title">
+          <div class="panel-head">
+            <h2 id="recent-title" data-i18n="dash.recentTitle">Recent conversations</h2>
+          </div>
+          <ul class="recent" id="recent-list"></ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="screen" id="screen-settings" data-screen="settings" hidden>
+    <div class="wrap page-head">
+      <div>
+        <p class="eyebrow" data-i18n="set.eyebrow">Preferences</p>
+        <h1 tabindex="-1" data-i18n="set.title">Settings</h1>
+      </div>
+      <span class="save-state" id="save-state" data-i18n="set.saved">Saved</span>
+    </div>
+    <div class="wrap settings-grid">
+      <div class="settings-main">
+        <section class="panel">
+          <div class="setting-row">
+            <div>
+              <h2 data-i18n="set.langTitle">Language and region</h2>
+              <p data-i18n="set.langDesc">The language drives the layout direction, the labels and the voice together.</p>
+            </div>
+            <div class="seg" role="group" aria-label="Language" data-i18n-aria="set.langTitle">
+              <button type="button" data-lang="en" aria-pressed="true">EN</button>
+              <button type="button" data-lang="ar" aria-pressed="false" lang="ar">ع</button>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div>
+              <h2 data-i18n="set.consentTitle">Save conversations</h2>
+              <p data-i18n="set.consentDesc">When this is off, conversations are not kept after the session ends.</p>
+            </div>
+            <label class="toggle-row toggle-row--compact" for="consent-toggle">
+              <span class="toggle-title" id="consent-state">Saved</span>
+              <input type="checkbox" id="consent-toggle" class="toggle-input" checked>
+              <span class="toggle-ui" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <h2 data-i18n="set.friendlyTitle">Friendly support</h2>
+              <p data-i18n="set.friendlyDesc">A gentler, reassuring register for health-awareness and support programmes.</p>
+            </div>
+            <label class="toggle-row toggle-row--compact" for="friendly-toggle-settings">
+              <span class="toggle-title" id="friendly-state">Off</span>
+              <input type="checkbox" id="friendly-toggle-settings" class="toggle-input">
+              <span class="toggle-ui" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <h2 data-i18n="set.avatarTitle">Avatar appearance</h2>
+              <p data-i18n="set.avatarDesc">The preview updates before you save.</p>
+            </div>
+            <div class="style-options" role="group" aria-label="Avatar appearance" data-i18n-aria="set.avatarTitle">
+              <button type="button" class="style-swatch" data-style="sage" aria-pressed="true"><span class="sw sw-sage"></span><span data-i18n="set.styleSage">Sage</span></button>
+              <button type="button" class="style-swatch" data-style="clay" aria-pressed="false"><span class="sw sw-clay"></span><span data-i18n="set.styleClay">Clay</span></button>
+              <button type="button" class="style-swatch" data-style="ink" aria-pressed="false"><span class="sw sw-ink"></span><span data-i18n="set.styleInk">Ink</span></button>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div>
+              <h2 data-i18n="set.voiceTitle">Voice</h2>
+              <p data-i18n="set.voiceDesc">Used to read Wajd's replies aloud.</p>
+            </div>
+            <select id="voice-select" class="select" aria-label="Voice" data-i18n-aria="set.voiceTitle">
+              <option value="soft" data-i18n="set.voiceSoft">Soft</option>
+              <option value="warm" data-i18n="set.voiceWarm">Warm</option>
+              <option value="off" data-i18n="set.voiceOff">Silent</option>
+            </select>
+          </div>
+          <div class="setting-row setting-row--danger">
+            <div>
+              <h2 data-i18n="set.dataTitle">Data and privacy</h2>
+              <p data-i18n="set.dataDesc">Deleting the conversation removes the messages stored in this browser.</p>
+              <p class="hint" data-i18n="set.deleteHint">Confirmation is required before deletion.</p>
+            </div>
+            <button type="button" class="btn btn-danger" id="delete-btn" data-i18n="set.delete">Delete conversation data</button>
+          </div>
+        </section>
+        <div class="settings-actions">
+          <button type="button" class="btn btn-primary" id="save-settings" data-i18n="set.save">Save changes</button>
+        </div>
+      </div>
+      <aside class="preview-panel">
+        <p class="eyebrow" data-i18n="set.preview">Live preview</p>
+        <div class="avatar-stage"><div class="avatar-slot" data-avatar="settings"></div></div>
+        <p class="preview-note" data-i18n="set.previewNote">The preview changes before you save.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<dialog id="log-dialog" class="dialog dialog--wide" aria-labelledby="log-dialog-title">
+  <div class="dialog-top">
+    <div>
+      <p class="eyebrow" data-i18n="log.eyebrow">Conversation log</p>
+      <h2 id="log-dialog-title">Student</h2>
+    </div>
+    <button type="button" class="icon-btn" id="close-log" aria-label="Close" data-i18n-aria="common.close">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div id="log-body"></div>
+</dialog>
+
+<dialog id="delete-dialog" class="dialog" role="alertdialog" aria-labelledby="delete-title" aria-describedby="delete-body">
+  <form method="dialog">
+    <p class="eyebrow" data-i18n="set.dataTitle">Data and privacy</p>
+    <h2 id="delete-title" data-i18n="dialog.title">Delete conversation data?</h2>
+    <p id="delete-body" data-i18n="dialog.body">The messages stored in this browser will be removed. This cannot be undone.</p>
+    <div class="dialog-actions">
+      <button type="submit" class="btn btn-ghost" value="cancel" data-i18n="dialog.cancel">Cancel</button>
+      <button type="submit" class="btn btn-danger" value="confirm" data-i18n="dialog.confirm">Delete</button>
+    </div>
+  </form>
+</dialog>
+
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p data-i18n="footer.project">Prototype for IS498 · An emotionally intelligent chatbot with an animated avatar</p>
+    <p data-i18n="footer.note">Sample data · no account required</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
